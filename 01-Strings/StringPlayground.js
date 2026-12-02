@@ -1,13 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-let tester = "shivam";
-// console.log(tester.length)
-// for (let i = 0; i < tester.length; i++) {
-//     console.log(tester.charAt(i));
-// }
-// for (let i = 0; i < tester.length; i++) {
-//     console.log(tester[i]);
-// }
-for (let i = 0; i < tester.length; i++) {
-    console.log(tester[i]);
+let str = "Programming";
+let rvr = "";
+for (let i = str.length - 1; i >= 0; i--) {
+    rvr = rvr + str[i];
 }
+console.log(rvr);

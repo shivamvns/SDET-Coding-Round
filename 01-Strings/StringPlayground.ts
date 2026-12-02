@@ -1,19 +1,10 @@
-let tester:string="shivam"
+let str: string= "Programming"
 
-// console.log(tester.length)
+let rvr:string=""
 
-
-
-
-
-// for (let i = 0; i < tester.length; i++) {
-//     console.log(tester.charAt(i));
-// }
-
-// for (let i = 0; i < tester.length; i++) {
-//     console.log(tester[i]);
-// }
-
-for (let i = 0; i < tester.length; i++) {
-  console.log(tester[i]);
+for(let i=str.length-1; i>=0; i--){
+  rvr=rvr+str[i]
+ 
 }
+
+ console.log(rvr)
